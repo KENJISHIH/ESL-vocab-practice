@@ -32,6 +32,9 @@ SEMESTERS = [
     ("spring2027_week", "2027-spring", "2027 Spring"),
     # 文法課的不規則字（不是單字本）：week03 ＝ Unit 03，選單顯示成 Unit
     ("grammar_week",    "grammar",     "📗 Grammar 文法"),
+    # Science 補充單字（期中考題目常見、單字本沒有的字）：week01–03 ＝ 植物／動物／食物鏈與棲地三組，
+    # 選單上的名稱在 vocab_manifest.js 的 SCIENCE_SUP_LABELS
+    ("sciencesup_week", "science-sup", "🔬 Science 補充"),
 ]
 
 MARKERS = {

@@ -3,6 +3,13 @@
 // 新增一週只要在這裡加一行，並在 index.html 載入對應的 _data.js
 // 這份 manifest 會自動驅動週數下拉選單與 ALL 模式切換。
 
+// 🔬 Science 補充單字三組的選單名稱（sciencesup_weekNN_data.js 的 NN → 名稱）
+const SCIENCE_SUP_LABELS = {
+    1: '🌱 植物 Plants（Ch1）',
+    2: '🐾 動物 Animals（Ch2）',
+    3: '🔗 食物鏈與棲地（Ch3）',
+};
+
 // VOCAB_MANIFEST:START
 const VOCAB_MANIFEST = [
     // ─── 2025 Fall ───
@@ -46,6 +53,10 @@ const VOCAB_MANIFEST = [
     { semester: '2026-fall', semesterLabel: '2026 Fall', week: 12, dataVar: 'fall2026Week12Data', scriptSrc: 'fall2026_week12_data.js' },
     // ─── 📗 Grammar 文法 ───
     { semester: 'grammar', semesterLabel: '📗 Grammar 文法', week: 3, dataVar: 'grammarUnit3Data', scriptSrc: 'grammar_week03_data.js' },
+    // ─── 🔬 Science 補充 ───
+    { semester: 'science-sup', semesterLabel: '🔬 Science 補充', week: 1, dataVar: 'sciSup1Data', scriptSrc: 'sciencesup_week01_data.js' },
+    { semester: 'science-sup', semesterLabel: '🔬 Science 補充', week: 2, dataVar: 'sciSup2Data', scriptSrc: 'sciencesup_week02_data.js' },
+    { semester: 'science-sup', semesterLabel: '🔬 Science 補充', week: 3, dataVar: 'sciSup3Data', scriptSrc: 'sciencesup_week03_data.js' },
 ];
 // VOCAB_MANIFEST:END
 
@@ -120,6 +131,10 @@ const VOCAB_DATA = {
     fall2026Week12Data,
     // 📗 Grammar 文法
     grammarUnit3Data,
+    // 🔬 Science 補充
+    sciSup1Data,
+    sciSup2Data,
+    sciSup3Data,
 };
 // VOCAB_DATA:END
 

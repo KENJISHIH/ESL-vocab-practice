@@ -4,6 +4,14 @@
 
 ## 2026-11-07
 
+- **新增「🔬 Science 補充單字」**（下拉選單最下面新群組，3 組共 34 字，另有「🔥 ALL Science 補充」）：週三 Science 期中考的題目、選項與課本重點裡常出現、但 W1–W9 單字本沒有的關鍵字，先認得它們答題會快很多
+  - 🌱 植物（Ch1，13 字）：seed、sprout、flower、fruit、root、stem、sunlight、life cycle、pine tree、cone、shell、alive、living thing
+  - 🐾 動物（Ch2，13 字）：insect、backbone、classify、feather、fur、scaly、gill、fin、lay eggs、give birth、jellyfish、butterfly、skunk
+  - 🔗 食物鏈與棲地（Ch3，8 字）：lizard、eagle、hawk、dragonfly、food web、hunt、beaver、dam
+  - Study／Cards／Quiz／Spell／🎧 聽寫全部可用；有中文釋義、單字與例句發音（34 個單字音檔＋68 句例句音檔，Edge TTS Jenny）；定義與例句自編
+  - 已在 W1–W9 或其他學期單字本的字（oxygen、mineral、seedling、pollen、ripe、petal、trait、survive、reptile、amphibian、mammal、larva、pupa、adult、predator、prey、food chain、habitat、camouflage、adaptation、endangered、drought、flood、lung、snake、sun、energy…）不重複放
+  - 幕後：資料檔 `sciencesup_week01–03_data.js`（借用 `sync_manifest.py` 的 `*_week*_data.js` 規則，semester＝`science-sup`；選單名稱在 `vocab_manifest.js` 的 `SCIENCE_SUP_LABELS`）；`tools/gen_word_tts_edge.py` 補單字音檔（Edge TTS、無日配額）；`check_coverage.py` 對 science-sup 不要求每組 10 字；`sw.js` 快取跳到 v5
+  - 之後要加字：在 `sciencesup_weekNN_data.js` 加字 → `python3 tools/sync_manifest.py` → `python3 tools/gen_word_tts_edge.py --all-sciencesup` 與 `python3 tools/gen_example_tts.py sciencesup_weekNN_data.js` → `check_coverage.py science-sup` → `sw.js` 的 CACHE 跳版
 - **新增「🔀 易混淆練習區」**（底部導覽「易混淆」，不管下拉選哪一週都能進）：專門練「長得像、意思不同」的字
   - 起因：複習期中考時發現心心常把 **scratched／stretchy** 搞混
   - 進去先看**字對卡片列表**，點一組看**對照卡**：兩個字上下並排大字、**不同的字母標色**、詞性＋中文＋提示，每個字和它的變化形都有 🔈

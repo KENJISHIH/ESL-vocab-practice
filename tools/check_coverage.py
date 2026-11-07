@@ -28,6 +28,7 @@ SEMESTER_OF_PREFIX = {
     "fall2026_week": "2026-fall",
     "spring2027_week": "2027-spring",
     "grammar_week": "grammar",
+    "sciencesup_week": "science-sup",
 }
 
 
@@ -88,7 +89,8 @@ def main() -> None:
         n_audio = n - len(missing_audio)
 
         notes = []
-        if n != WORDS_PER_WEEK:
+        # Science 補充是依主題分組的字，每組幾個字都可以（不走每日模式）
+        if n != WORDS_PER_WEEK and sem != "science-sup":
             notes.append(f"⚠️ 字數 {n}≠{WORDS_PER_WEEK}（每日模式會有空檔）")
             problems.append(f"{f.name}: 字數 {n}")
         for w in words:
