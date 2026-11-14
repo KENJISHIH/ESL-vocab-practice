@@ -2,6 +2,15 @@
 
 本專案的功能更新紀錄，最新在最上面。日期為實際上線（push）日。
 
+## 2026-11-14
+
+- **2026 Fall 單字本補齊：W13–W19、W22 共 8 週 80 字上線**（W10／W11、W20／W21 是複習考試週，本來就沒有新字）→ 全學期 18 週 180 字到齊
+  - 每週都有中文釋義、單字發音（Achernar）、例句發音（Edge TTS Jenny，160 句）；Study／Cards／Quiz／Spell／🎧 聽寫全部可用
+  - OCR 結果逐字對照課本照片校對過；課本本身的錯字在站上改正，以免背到錯的拼法：W18 `exersice`→`exercise`、W19 `checkes`→`checks`、`childrren`→`children`、`sause`→`cause`，另補兩句漏掉的句號（gear、monitor 例句）
+- **🔀 易混淆練習區加 8 組（共 14 組）**，從全學期單字比對拼法／讀音挑出：crate／crater／cracker、explore／explode／explain、float／flood、teach／reach／search（含 taught）、busy／bushy、musty／mustache、exciting／excitement（考詞性）、predator／operator；例句自編，新增 62 個音檔
+  - 字對單字的範圍從 W1–W9 放寬為整個 2026 Fall（`tools/test_confusable.js` 跟著改）
+- 幕後：`sw.js` 快取跳到 v6
+
 ## 2026-11-07
 
 - **新增「🔬 Science 補充單字」**（下拉選單最下面新群組，3 組共 34 字，另有「🔥 ALL Science 補充」）：週三 Science 期中考的題目、選項與課本重點裡常出現、但 W1–W9 單字本沒有的關鍵字，先認得它們答題會快很多

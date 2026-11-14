@@ -51,6 +51,14 @@ const VOCAB_MANIFEST = [
     { semester: '2026-fall', semesterLabel: '2026 Fall', week: 8, dataVar: 'fall2026Week8Data', scriptSrc: 'fall2026_week08_data.js' },
     { semester: '2026-fall', semesterLabel: '2026 Fall', week: 9, dataVar: 'fall2026Week9Data', scriptSrc: 'fall2026_week09_data.js' },
     { semester: '2026-fall', semesterLabel: '2026 Fall', week: 12, dataVar: 'fall2026Week12Data', scriptSrc: 'fall2026_week12_data.js' },
+    { semester: '2026-fall', semesterLabel: '2026 Fall', week: 13, dataVar: 'fall2026Week13Data', scriptSrc: 'fall2026_week13_data.js' },
+    { semester: '2026-fall', semesterLabel: '2026 Fall', week: 14, dataVar: 'fall2026Week14Data', scriptSrc: 'fall2026_week14_data.js' },
+    { semester: '2026-fall', semesterLabel: '2026 Fall', week: 15, dataVar: 'fall2026Week15Data', scriptSrc: 'fall2026_week15_data.js' },
+    { semester: '2026-fall', semesterLabel: '2026 Fall', week: 16, dataVar: 'fall2026Week16Data', scriptSrc: 'fall2026_week16_data.js' },
+    { semester: '2026-fall', semesterLabel: '2026 Fall', week: 17, dataVar: 'fall2026Week17Data', scriptSrc: 'fall2026_week17_data.js' },
+    { semester: '2026-fall', semesterLabel: '2026 Fall', week: 18, dataVar: 'fall2026Week18Data', scriptSrc: 'fall2026_week18_data.js' },
+    { semester: '2026-fall', semesterLabel: '2026 Fall', week: 19, dataVar: 'fall2026Week19Data', scriptSrc: 'fall2026_week19_data.js' },
+    { semester: '2026-fall', semesterLabel: '2026 Fall', week: 22, dataVar: 'fall2026Week22Data', scriptSrc: 'fall2026_week22_data.js' },
     // ─── 📗 Grammar 文法 ───
     { semester: 'grammar', semesterLabel: '📗 Grammar 文法', week: 3, dataVar: 'grammarUnit3Data', scriptSrc: 'grammar_week03_data.js' },
     // ─── 🔬 Science 補充 ───
@@ -129,6 +137,14 @@ const VOCAB_DATA = {
     fall2026Week8Data,
     fall2026Week9Data,
     fall2026Week12Data,
+    fall2026Week13Data,
+    fall2026Week14Data,
+    fall2026Week15Data,
+    fall2026Week16Data,
+    fall2026Week17Data,
+    fall2026Week18Data,
+    fall2026Week19Data,
+    fall2026Week22Data,
     // 📗 Grammar 文法
     grammarUnit3Data,
     // 🔬 Science 補充

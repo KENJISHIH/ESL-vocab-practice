@@ -66,14 +66,11 @@ for (const s of SETS) {
 ok(ansNotInOpts === 0, '每題選項都含正解');
 ok(nonUniq === 0, '每題正解在選項中剛好出現一次');
 ok(noBase === 0, `每題 base 都是單字資料裡的字（${[...baseWords].join('、')}）→ 答錯時能進「🔁 複習錯過的字」`);
-// 每組的 words 都在 W1–W9（fall 2026）出現過
-const w19 = new Set();
-for (let w = 1; w <= 9; w++) {
-    const arr = vm.runInContext(`fall2026Week${w}Data.map(x => x.word.toLowerCase())`, ctx);
-    arr.forEach(x => w19.add(x));
-}
-const outside = SETS.flatMap(s => s.words.map(w => w.w)).filter(w => !w19.has(w));
-ok(outside.length === 0, `所有字對單字都在 2026 Fall W1–W9 範圍內${outside.length ? '（不在：' + outside.join(',') + '）' : ''}`);
+// 每組的 words 都在 2026 Fall 單字本出現過（2026-11-14 起從 W1–W9 擴到全學期）
+const fallWords = new Set(vm.runInContext(
+    `VOCAB_MANIFEST.filter(m => m.semester === '2026-fall').flatMap(m => VOCAB_DATA[m.dataVar].map(x => x.word.toLowerCase()))`, ctx));
+const outside = SETS.flatMap(s => s.words.map(w => w.w)).filter(w => !fallWords.has(w));
+ok(outside.length === 0, `所有字對單字都在 2026 Fall 單字本範圍內${outside.length ? '（不在：' + outside.join(',') + '）' : ''}`);
 
 console.log('\n=== 填入正解的完整句子 ===');
 const f1 = ctx.confFilledSentence(byId['scratch-stretchy'].questions[0]);

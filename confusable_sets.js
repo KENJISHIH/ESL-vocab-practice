@@ -8,7 +8,7 @@
 //   id      字對代號（英文，唯一）
 //   title   列表上顯示的標題
 //   why     為什麼容易混淆（給家長看，寫在對照卡上）
-//   words   每個字一筆：w 原形（要在 W1–W9 單字資料裡，音檔 audio/<w>.m4a）、pos、zh、tip、
+//   words   每個字一筆：w 原形（要在 2026 Fall 單字資料裡，音檔 audio/<w>.m4a）、pos、zh、tip、
 //           show 對照卡上的大字（可以是變化形，像 scratched）、forms 對照卡上可按 🔈 的變化形
 //   questions 每題一筆：
 //     s     句子，空格寫 ____，需要變化形時空格後面接 (ed)／(ing)／(s) 提示
@@ -184,6 +184,213 @@ const CONFUSABLE_SETS = [
               zh: '一片粉紅色的花瓣從花上掉下來，落在我的手上。', why: 'A pink ____ ＝一片可數的東西 → petal；pollen 是粉，不能說 a pollen。' },
             { s: 'A flower needs ____ to make seeds.', a: 'pollen', o: ['petal', 'pollen'], base: 'pollen',
               zh: '花需要花粉才能做出種子。', why: '做種子需要的是花粉 pollen，花瓣 petal 不能做種子。' },
+        ],
+    },
+
+    // ===== 2026-11-14 加的 8 組：從全學期單字比對拼法／讀音挑候選，Kenji 勾選 =====
+
+    // ⑦ 字形像：crate 加 r 就是 crater，cracker 多了 ck（W3／W13／W8）
+    {
+        id: 'crate-crater-cracker',
+        title: 'crate ／ crater ／ cracker',
+        why: '三個字都是 cra 開頭，只差一兩個字母。crate＝木箱，crater＝火山口（大坑洞），cracker＝鹹餅乾。',
+        words: [
+            { w: 'crate', show: 'crate', pos: 'n.', zh: '木箱；板條箱', tip: '裝東西的大木箱。cr‧a‧te，結尾 e，沒有 r。', forms: ['crate', 'crates'] },
+            { w: 'crater', show: 'crater', pos: 'n.', zh: '火山口；坑洞', tip: '地上的大坑，常是火山造成的。crate＋r → crater。', forms: ['crater', 'craters'] },
+            { w: 'cracker', show: 'cracker', pos: 'n.', zh: '鹹餅乾', tip: '脆脆的小餅乾，可以吃。cr‧a‧ck‧er，中間有 ck。', forms: ['cracker', 'crackers'] },
+        ],
+        questions: [
+            { s: 'From the plane, we saw a huge ____ at the top of the volcano.', a: 'crater', o: ['crate', 'crater', 'cracker'], base: 'crater',
+              zh: '從飛機上，我們看到火山頂上有一個巨大的火山口。', why: '火山頂上的大坑 → crater。crate 是木箱、cracker 是餅乾。' },
+            { s: 'We packed the apples in a big wooden ____.', a: 'crate', o: ['crate', 'crater', 'cracker'], base: 'crate',
+              zh: '我們把蘋果裝進一個大木箱裡。', why: 'wooden（木頭做的）、可以裝蘋果 → crate。' },
+            { s: 'I ate a salty ____ with cheese for a snack.', a: 'cracker', o: ['crate', 'crater', 'cracker'], base: 'cracker',
+              zh: '我吃了一片鹹餅乾配起司當點心。', why: 'ate（吃）、salty（鹹的）→ 能吃的是 cracker。' },
+            { s: 'The moon has many round ____ (s) on its surface.', a: 'craters', o: ['crates', 'craters', 'crackers'], base: 'crater',
+              zh: '月球表面有很多圓形的坑洞。', why: '月球表面圓圓的大坑 → craters。' },
+            { s: 'The farmer carried a ____ full of oranges to the truck.', a: 'crate', o: ['crate', 'crater', 'cracker'], base: 'crate',
+              zh: '農夫把一整箱柳丁搬上卡車。', why: '可以搬、裡面裝滿柳丁 → crate（木箱）。' },
+            { s: 'This ____ is so crunchy that it breaks in my mouth.', a: 'cracker', o: ['crate', 'crater', 'cracker'], base: 'cracker',
+              zh: '這片餅乾脆到在我嘴裡碎掉了。', why: '在嘴裡、脆脆的 → cracker。' },
+        ],
+    },
+
+    // ⑧ 都是 expl- 開頭的動詞（W9 explore／W17 explode／W12 explain）
+    {
+        id: 'explore-explode-explain',
+        title: 'explore ／ explode ／ explain',
+        why: '三個都是 expl 開頭的動詞，只差後面。explore＝去探險、找新東西，explode＝爆炸，explain＝解釋給人聽。',
+        words: [
+            { w: 'explore', show: 'explore', pos: 'v.', zh: '探索；探險', tip: '到沒去過的地方找新東西。expl‧ore，r 結尾＋e。', forms: ['explore', 'explored'] },
+            { w: 'explode', show: 'explode', pos: 'v.', zh: '爆炸', tip: '「碰！」一聲炸開。expl‧ode，d 結尾＋e。', forms: ['explode', 'exploded'] },
+            { w: 'explain', show: 'explain', pos: 'v.', zh: '解釋；說明', tip: '說清楚讓別人懂。expl‧ain，ai 加 n。', forms: ['explain', 'explained'] },
+        ],
+        questions: [
+            { s: 'The firework will ____ in the sky with a loud bang.', a: 'explode', o: ['explore', 'explode', 'explain'], base: 'explode',
+              zh: '煙火會在天空中「碰」一聲爆開。', why: 'loud bang（很大的碰一聲）→ explode。' },
+            { s: 'I don\'t get this game. Please ____ the rules to me.', a: 'explain', o: ['explore', 'explode', 'explain'], base: 'explain',
+              zh: '我看不懂這個遊戲，請把規則解釋給我聽。', why: '不懂 → 請人說明 → explain the rules to me。' },
+            { s: 'We like to ____ the forest and find new bugs.', a: 'explore', o: ['explore', 'explode', 'explain'], base: 'explore',
+              zh: '我們喜歡去森林探險、找新的蟲子。', why: '到森林裡到處找新東西 → explore。' },
+            { s: 'The balloon got too big and ____ (ed) with a POP!', a: 'exploded', o: ['explored', 'exploded', 'explained'], base: 'explode',
+              zh: '氣球吹得太大，「啵」一聲爆掉了！', why: 'POP（爆破聲）→ exploded。' },
+            { s: 'The teacher used a picture to ____ the answer to us.', a: 'explain', o: ['explore', 'explode', 'explain'], base: 'explain',
+              zh: '老師用一張圖把答案解釋給我們聽。', why: '把答案講給我們懂 → explain ... to us。' },
+            { s: 'Astronauts fly in rockets to ____ space.', a: 'explore', o: ['explore', 'explode', 'explain'], base: 'explore',
+              zh: '太空人坐火箭去探索太空。', why: '去太空找新東西 → explore。' },
+        ],
+    },
+
+    // ⑨ fl- 開頭、讀音也像（W14 float／W9、W19 flood）
+    {
+        id: 'float-flood',
+        title: 'float ／ flood',
+        why: '都是 fl 開頭、讀起來很像。float 是動詞「浮在水上」，flood 是名詞「洪水、淹水」。',
+        words: [
+            { w: 'float', show: 'float', pos: 'v.', zh: '漂浮', tip: '浮在水面上不沉下去。fl‧oa‧t，oa 加 t。', forms: ['float', 'floats'] },
+            { w: 'flood', show: 'flood', pos: 'n.', zh: '洪水；淹水', tip: '很多水淹過來。fl‧oo‧d，兩個 o 加 d。', forms: ['flood'] },
+        ],
+        questions: [
+            { s: 'A rubber duck can ____ on the water.', a: 'float', o: ['float', 'flood'], base: 'float',
+              zh: '橡皮鴨可以浮在水上。', why: 'can 後面接動詞原形；浮在水上 → float。' },
+            { s: 'After three days of heavy rain, there was a ____ in our town.', a: 'flood', o: ['float', 'flood'], base: 'flood',
+              zh: '連下三天大雨之後，我們的鎮上淹水了。', why: 'there was a ＋名詞；大雨造成的 → flood。' },
+            { s: 'Wood can ____, but a rock will sink.', a: 'float', o: ['float', 'flood'], base: 'float',
+              zh: '木頭會浮起來，但石頭會沉下去。', why: '跟 sink（沉）相反 → float。' },
+            { s: 'The ____ covered the streets with water, so cars could not drive.', a: 'flood', o: ['float', 'flood'], base: 'flood',
+              zh: '洪水把街道淹滿了水，車子沒辦法開。', why: '把街道淹滿水 → flood。' },
+            { s: 'I lie on my back and ____ in the pool.', a: 'float', o: ['float', 'flood'], base: 'float',
+              zh: '我仰躺著漂在游泳池裡。', why: '人躺在水面上 → float。' },
+            { s: 'The river got too full and caused a ____.', a: 'flood', o: ['float', 'flood'], base: 'flood',
+              zh: '河水漲得太滿，造成了水災。', why: 'caused a ＋名詞；河水滿出來 → flood。' },
+        ],
+    },
+
+    // ⑩ -each／-earch 押韻（W12 teach、search／W14 reach）
+    {
+        id: 'teach-reach-search',
+        title: 'teach ／ reach ／ search',
+        why: '三個字結尾都唸 -each／-earch，拼字很容易互換。teach＝教，reach＝伸手搆，search＝仔細找。teach 的過去式是 taught，不是 teached。',
+        words: [
+            { w: 'teach', show: 'teach', pos: 'v.', zh: '教', tip: 't‧each。過去式不規則：taught。', forms: ['teach', 'teaches', 'taught'] },
+            { w: 'reach', show: 'reach', pos: 'v.', zh: '伸手搆到', tip: 'r‧each。伸長手臂去碰東西。', forms: ['reach', 'reached'] },
+            { w: 'search', show: 'search', pos: 'v.', zh: '搜尋；仔細找', tip: 's‧ear‧ch，中間是 ear（耳朵）。', forms: ['search', 'searched'] },
+        ],
+        questions: [
+            { s: 'Ms. Lin will ____ us how to draw a cat.', a: 'teach', o: ['teach', 'reach', 'search'], base: 'teach',
+              zh: '林老師會教我們怎麼畫貓。', why: 'teach 某人 how to… → 教某人怎麼做。' },
+            { s: 'I can\'t ____ the top shelf. I\'m too short.', a: 'reach', o: ['teach', 'reach', 'search'], base: 'reach',
+              zh: '我搆不到最上層的架子，我太矮了。', why: '太矮、搆不到高處 → reach。' },
+            { s: 'I lost my key, so I will ____ my bag for it.', a: 'search', o: ['teach', 'reach', 'search'], base: 'search',
+              zh: '我的鑰匙不見了，所以我要翻找我的包包。', why: '東西不見 → 仔細找 → search my bag for it。' },
+            { s: 'The baby stretched out her arm to ____ the toy.', a: 'reach', o: ['teach', 'reach', 'search'], base: 'reach',
+              zh: '寶寶伸長手臂去搆玩具。', why: 'stretched out her arm（伸長手臂）→ reach。' },
+            { s: 'My dad ____ (s) me to ride a bike every Sunday.', a: 'teaches', o: ['teaches', 'reaches', 'searches'], base: 'teach',
+              zh: '我爸爸每個星期天教我騎腳踏車。', why: '教我騎車 → teaches（My dad 是單數，加 es）。' },
+            { s: 'The police ____ (ed) the whole house for the missing cat.', a: 'searched', o: ['searched', 'reached', 'taught'], base: 'search',
+              zh: '警察把整間房子都找過一遍，要找走失的貓。', why: '找走失的貓 → searched … for。' },
+            { s: 'Last year, Grandpa ____ me how to play chess.', a: 'taught', o: ['taught', 'reached', 'searched'], base: 'teach',
+              zh: '去年，爺爺教我下西洋棋。', why: '教我怎麼下棋 → teach 的過去式 taught（不是 teached）。' },
+        ],
+    },
+
+    // ⑪ 只差一個 h（W9 busy／W22 bushy）
+    {
+        id: 'busy-bushy',
+        title: 'busy ／ bushy',
+        why: '只差一個 h！busy＝很忙，bushy＝毛或頭髮又多又濃（像 bush 灌木叢）。',
+        words: [
+            { w: 'busy', show: 'busy', pos: 'adj.', zh: '忙碌的', tip: 'b‧u‧s‧y，沒有 h。事情很多。', forms: ['busy'] },
+            { w: 'bushy', show: 'bushy', pos: 'adj.', zh: '濃密的；毛茸茸的', tip: 'bush（灌木叢）＋y，有 h。毛很多很濃。', forms: ['bushy'] },
+        ],
+        questions: [
+            { s: 'Mom is very ____ today. She has a lot of work.', a: 'busy', o: ['busy', 'bushy'], base: 'busy',
+              zh: '媽媽今天很忙，她有很多工作。', why: 'a lot of work（很多工作）→ busy。' },
+            { s: 'The squirrel has a big, ____ tail.', a: 'bushy', o: ['busy', 'bushy'], base: 'bushy',
+              zh: '松鼠有一條又大又蓬的尾巴。', why: '尾巴毛又多又濃 → bushy。' },
+            { s: 'My grandpa has thick, ____ eyebrows.', a: 'bushy', o: ['busy', 'bushy'], base: 'bushy',
+              zh: '我爺爺的眉毛又粗又濃。', why: '眉毛很濃 → bushy。' },
+            { s: 'The street is ____ with cars and people.', a: 'busy', o: ['busy', 'bushy'], base: 'busy',
+              zh: '街上車子和人都很多，很熱鬧。', why: '車多人多、很繁忙 → busy。' },
+            { s: 'I can\'t play now. I\'m ____ doing my homework.', a: 'busy', o: ['busy', 'bushy'], base: 'busy',
+              zh: '我現在不能玩，我在忙著寫功課。', why: 'busy doing… ＝忙著做某事。' },
+            { s: 'The fox has soft, ____ fur.', a: 'bushy', o: ['busy', 'bushy'], base: 'bushy',
+              zh: '狐狸有柔軟又濃密的毛。', why: '毛又多又濃 → bushy。' },
+        ],
+    },
+
+    // ⑫ must- 開頭（W16 musty／W22 mustache）
+    {
+        id: 'musty-mustache',
+        title: 'musty ／ mustache',
+        why: '都是 must 開頭。musty＝有霉味的（形容詞），mustache＝嘴唇上方的鬍子（名詞）。',
+        words: [
+            { w: 'musty', show: 'musty', pos: 'adj.', zh: '霉味的', tip: 'must＋y。聞起來又舊又潮。', forms: ['musty'] },
+            { w: 'mustache', show: 'mustache', pos: 'n.', zh: '八字鬍；小鬍子', tip: 'must‧ache，結尾 ache。長在上嘴唇上面。', forms: ['mustache'] },
+        ],
+        questions: [
+            { s: 'The old box in the basement smells ____.', a: 'musty', o: ['musty', 'mustache'], base: 'musty',
+              zh: '地下室那個舊箱子聞起來有霉味。', why: 'smells ＋形容詞；地下室的舊箱子 → musty。' },
+            { s: 'My uncle has a black ____ above his lip.', a: 'mustache', o: ['musty', 'mustache'], base: 'mustache',
+              zh: '我叔叔的嘴唇上方有黑色的鬍子。', why: '長在嘴唇上方 → mustache。' },
+            { s: 'Open the window! This room smells old and ____.', a: 'musty', o: ['musty', 'mustache'], base: 'musty',
+              zh: '開窗！這個房間聞起來又舊又有霉味。', why: 'old and ＋形容詞，形容味道 → musty。' },
+            { s: 'The man shaved off his ____.', a: 'mustache', o: ['musty', 'mustache'], base: 'mustache',
+              zh: '那個男人把他的鬍子刮掉了。', why: 'his ＋名詞；可以刮掉的 → mustache。' },
+            { s: 'The clown drew a funny ____ on his face.', a: 'mustache', o: ['musty', 'mustache'], base: 'mustache',
+              zh: '小丑在臉上畫了好笑的鬍子。', why: 'a funny ＋名詞；畫在臉上 → mustache。' },
+            { s: 'The old books in Grandma\'s attic had a ____ smell.', a: 'musty', o: ['musty', 'mustache'], base: 'musty',
+              zh: '奶奶閣樓裡的舊書有一股霉味。', why: '形容 smell（味道）→ musty。' },
+        ],
+    },
+
+    // ⑬ 同字根、考詞性（W12 exciting 形容詞／W2 excitement 名詞）
+    {
+        id: 'exciting-excitement',
+        title: 'exciting ／ excitement',
+        why: '同一個字根。exciting 是形容詞「刺激的、好玩的」，用來形容東西；excitement 是名詞「興奮的感覺」。看空格要放形容詞還是名詞。',
+        words: [
+            { w: 'exciting', show: 'exciting', pos: 'adj.', zh: '刺激的；令人興奮的', tip: '-ing 結尾，形容事情：an exciting game。', forms: ['exciting'] },
+            { w: 'excitement', show: 'excitement', pos: 'n.', zh: '興奮', tip: '-ment 結尾是名詞：a lot of excitement、with excitement。', forms: ['excitement'] },
+        ],
+        questions: [
+            { s: 'The roller coaster ride was so ____!', a: 'exciting', o: ['exciting', 'excitement'], base: 'exciting',
+              zh: '雲霄飛車好刺激！', why: 'was so ＋形容詞 → exciting。' },
+            { s: 'The kids jumped up and down with ____.', a: 'excitement', o: ['exciting', 'excitement'], base: 'excitement',
+              zh: '孩子們興奮得跳上跳下。', why: 'with ＋名詞 → with excitement（帶著興奮）。' },
+            { s: 'This is an ____ story about pirates.', a: 'exciting', o: ['exciting', 'excitement'], base: 'exciting',
+              zh: '這是一個關於海盜的精彩故事。', why: '放在名詞 story 前面形容它 → 形容詞 exciting。' },
+            { s: 'There was a lot of ____ before the big game.', a: 'excitement', o: ['exciting', 'excitement'], base: 'excitement',
+              zh: '大比賽開始前，大家都很興奮。', why: 'a lot of ＋名詞 → excitement。' },
+            { s: 'Winning the race was very ____.', a: 'exciting', o: ['exciting', 'excitement'], base: 'exciting',
+              zh: '贏得比賽非常令人興奮。', why: 'very ＋形容詞 → exciting。' },
+            { s: 'I couldn\'t sleep because of my ____ about the trip.', a: 'excitement', o: ['exciting', 'excitement'], base: 'excitement',
+              zh: '我因為期待旅行太興奮，睡不著。', why: 'my ＋名詞 → excitement。' },
+        ],
+    },
+
+    // ⑭ 都是 -ator 結尾（W8 predator／W18 operator）
+    {
+        id: 'predator-operator',
+        title: 'predator ／ operator',
+        why: '都是 -ator 結尾的「人或動物」。predator＝會獵捕別的動物的掠食者，operator＝操作機器或駕駛車輛的人。',
+        words: [
+            { w: 'predator', show: 'predator', pos: 'n.', zh: '掠食者', tip: 'pred‧a‧tor，p 開頭有 d。獅子、老鷹都是。', forms: ['predator', 'predators'] },
+            { w: 'operator', show: 'operator', pos: 'n.', zh: '操作員；駕駛員', tip: 'op‧er‧a‧tor，o 開頭。開機器、開車的人。', forms: ['operator', 'operators'] },
+        ],
+        questions: [
+            { s: 'The crane ____ moved the heavy box with a big machine.', a: 'operator', o: ['predator', 'operator'], base: 'operator',
+              zh: '吊車操作員用大機器把重箱子移走。', why: '用機器做事的人 → operator。' },
+            { s: 'An owl is a ____. It catches mice at night.', a: 'predator', o: ['predator', 'operator'], base: 'predator',
+              zh: '貓頭鷹是掠食者，牠晚上抓老鼠。', why: '會抓老鼠來吃 → predator。' },
+            { s: 'The train ____ sits in the front and drives the train.', a: 'operator', o: ['predator', 'operator'], base: 'operator',
+              zh: '火車駕駛員坐在最前面開火車。', why: '開火車的人 → operator。' },
+            { s: 'A rabbit runs away fast when it sees a ____.', a: 'predator', o: ['predator', 'operator'], base: 'predator',
+              zh: '兔子看到掠食者就趕快逃走。', why: '兔子怕、會逃跑 → 會吃牠的 predator。' },
+            { s: 'The machine ____ pushed a button to start it.', a: 'operator', o: ['predator', 'operator'], base: 'operator',
+              zh: '機器操作員按下按鈕啟動機器。', why: '操作機器的人 → operator。' },
+            { s: 'Sharks are ocean ____ (s).', a: 'predators', o: ['predators', 'operators'], base: 'predator',
+              zh: '鯊魚是海洋裡的掠食者。', why: '鯊魚會獵捕其他魚 → predators。' },
         ],
     },
 ];
