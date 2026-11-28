@@ -83,6 +83,8 @@ const EXAM_RANGES = [
       only: ['ceiling', 'stretchy', 'amphibian', 'larva', 'camouflage', 'pajamas', 'ambulance', 'commotion', 'adaptation'], dictation: true },
     { semester: '2026-fall', id: 'midterm', label: '📝 Week 1–9 期中考範圍', weeks: [1, 2, 3, 4, 5, 6, 7, 8, 9], dictation: true },
     // 期中複習卷（11/4）錯字＋先前錯字集中營去重；protect/predator 混淆、release/reptile/trait/balanced diet/breathe 拼寫錯
+    // 11/27 Class Note W13：「下周複習小考 Week 12~14 周的單字」（12/9 Monthly Spelling Check 3 的範圍尚未確認，標題不寫 Check 3）
+    { semester: '2026-fall', id: 'review1214', label: '✏️ Week 12–14 複習小考', weeks: [12, 13, 14], dictation: true },
     { semester: '2026-fall', id: 'wrong_midterm', label: '❌ 期中錯字集中營', weeks: [1, 3, 4, 5, 6, 7, 8],
       only: ['protect', 'predator', 'shiver', 'giggle', 'snuggle', 'release', 'reptile', 'trait', 'balanced diet', 'breathe',
              'camouflage', 'commotion', 'adaptation', 'ceiling', 'stretchy', 'amphibian', 'larva', 'pajamas', 'ambulance'], dictation: true },
