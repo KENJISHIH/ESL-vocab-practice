@@ -32,7 +32,7 @@ const fall2026Week15Data = [
         zh: '手推車',
         pos: '(n.)',
         def: 'a small cart used to move things',
-        keys: ['move things'],
+        keys: ['cart used to move things'],
         ex: '1. I help Mom to push a handcart when we go shopping.<br>2. Could you get a handcart? I want to buy a lot.',
         category: 'Reading',
     },

@@ -59,7 +59,7 @@ const fall2026Week14Data = [
         zh: '軟軟濕濕的；黏糊糊的',
         pos: '(adj.)',
         def: 'soft and often wet',
-        keys: ['soft', 'wet'],
+        keys: ['soft', 'often wet'],
         ex: '1. After the rain, the ground was wet and squishy.<br>2. Watch out! The mud is soft and squishy.',
         category: 'Reading',
     },
