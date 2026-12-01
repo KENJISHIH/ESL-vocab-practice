@@ -173,6 +173,10 @@ const DAILY_PLAN = {
     // 放假的平日（國定假日、颱風假…）。純標示用：那天改成複習整週、不催她背新字。
     // 週次是照日曆週算的，所以填不填都「不會」影響 W?/Day? 的對齊，可以安心留空。
     // 2026 Fall 學期內落在平日的國定假日（皆為星期五）：
+    // 老師的週次從這天起比日曆週多 1（W12 實為 11/9 那週，不是 11/16），之後都 +1
+    weekShifts: [
+        { from: '2026-11-09', add: 1 },
+    ],
     skipDates: [
         '2026-09-25',   // 中秋節
         '2026-10-09',   // 國慶連假補假
@@ -215,7 +219,8 @@ function weekAndDay(startISO, today) {
     const monday = new Date(cur);
     monday.setDate(monday.getDate() - (dow === 0 ? 6 : dow - 1));
 
-    const weekNo = Math.round((monday - start) / (7 * 86400000)) + 1;
+    let weekNo = Math.round((monday - start) / (7 * 86400000)) + 1;
+    (DAILY_PLAN.weekShifts || []).forEach(s => { if (localISODate(monday) >= s.from) weekNo += s.add; });
     // 平日 Day1–Day5；週末不推進，停在 Day5
     const dayInWeek = (dow >= 1 && dow <= 5) ? dow : DAILY_PLAN.daysPerWeek;
     return { weekNo, dayInWeek };
