@@ -85,6 +85,8 @@ const EXAM_RANGES = [
     // 期中複習卷（11/4）錯字＋先前錯字集中營去重；protect/predator 混淆、release/reptile/trait/balanced diet/breathe 拼寫錯
     // 11/27 Class Note W13：「下周複習小考 Week 12~14 周的單字」（12/9 Monthly Spelling Check 3 的範圍尚未確認，標題不寫 Check 3）
     { semester: '2026-fall', id: 'review1214', label: '✏️ Week 12–14 複習小考', weeks: [12, 13, 14], dictation: true },
+    // 12/24 Class Note W17：「複習背第 12~18 周的單字，下周考」
+    { semester: '2026-fall', id: 'review1218', label: '✏️ Week 12–18 複習小考', weeks: [12, 13, 14, 15, 16, 17, 18], dictation: true },
     { semester: '2026-fall', id: 'wrong_midterm', label: '❌ 期中錯字集中營', weeks: [1, 3, 4, 5, 6, 7, 8],
       only: ['protect', 'predator', 'shiver', 'giggle', 'snuggle', 'release', 'reptile', 'trait', 'balanced diet', 'breathe',
              'camouflage', 'commotion', 'adaptation', 'ceiling', 'stretchy', 'amphibian', 'larva', 'pajamas', 'ambulance'], dictation: true },
@@ -95,6 +97,7 @@ const WRONG_SEEDS = [
     { id: 'fall2026-spelling1', words: ['scratch', 'doughnut'] },  // 9/24 Spelling Check 1，86 分
     { id: 'fall2026-w6quiz', words: ['commotion', 'camouflage', 'adaptation'] },  // 10/16 W6 小考 79 分
     { id: 'fall2026-midterm-review', words: ['protect', 'predator', 'shiver', 'giggle', 'snuggle', 'release', 'reptile', 'trait', 'balanced diet', 'breathe'] },  // 11/4 期中複習卷
+    { id: 'fall2026-w17quiz', words: ['practice', 'crowded', 'parade', 'celebration', 'holiday'] },  // 12/24 W17 小考 75 分：practice／crowded 拼錯；parade／celebration／holiday 字義配錯
 ];
 
 // VOCAB_DATA:START

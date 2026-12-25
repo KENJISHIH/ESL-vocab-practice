@@ -2,6 +2,11 @@
 
 本專案的功能更新紀錄，最新在最上面。日期為實際上線（push）日。
 
+## 2026-12-25
+
+- **新增「✏️ Week 12–18 複習小考」考試範圍**（2026 Fall 下拉選單）：依 12/24 Class Note「複習背第 12~18 周的單字，下周考」，共 70 字；Study／Cards／Quiz／Spell／🎧 聽寫都可用
+- **W17 小考錯字種進「🔁 複習錯過的字」**：practice、crowded（拼錯）、parade、celebration、holiday（字義配錯）
+
 ## 2026-11-28
 
 - **新增「✏️ Week 12–14 複習小考」考試範圍**（2026 Fall 下拉選單）：依 11/27 Class Note「下周複習小考 Week 12~14 周的單字」，共 30 字；Study／Cards／Quiz／Spell／🎧 聽寫都可用
