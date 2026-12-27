@@ -61,6 +61,7 @@ const VOCAB_MANIFEST = [
     { semester: '2026-fall', semesterLabel: '2026 Fall', week: 22, dataVar: 'fall2026Week22Data', scriptSrc: 'fall2026_week22_data.js' },
     // ─── 📗 Grammar 文法 ───
     { semester: 'grammar', semesterLabel: '📗 Grammar 文法', week: 3, dataVar: 'grammarUnit3Data', scriptSrc: 'grammar_week03_data.js' },
+    { semester: 'grammar', semesterLabel: '📗 Grammar 文法', week: 9, dataVar: 'grammarUnit9Data', scriptSrc: 'grammar_week09_data.js' },
     // ─── 🔬 Science 補充 ───
     { semester: 'science-sup', semesterLabel: '🔬 Science 補充', week: 1, dataVar: 'sciSup1Data', scriptSrc: 'sciencesup_week01_data.js' },
     { semester: 'science-sup', semesterLabel: '🔬 Science 補充', week: 2, dataVar: 'sciSup2Data', scriptSrc: 'sciencesup_week02_data.js' },
@@ -152,6 +153,7 @@ const VOCAB_DATA = {
     fall2026Week22Data,
     // 📗 Grammar 文法
     grammarUnit3Data,
+    grammarUnit9Data,
     // 🔬 Science 補充
     sciSup1Data,
     sciSup2Data,

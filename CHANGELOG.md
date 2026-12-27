@@ -2,6 +2,10 @@
 
 本專案的功能更新紀錄，最新在最上面。日期為實際上線（push）日。
 
+## 2026-12-27
+
+- **📗 Grammar 文法新增「Unit 9」**：第三人稱單數的特殊變化 has（have）、goes（go）、does（do），出自 Grammar Space Beginner 2 Unit 9 Grammar Station 的 exceptions；含中文、單字與例句發音
+
 ## 2026-12-25
 
 - **新增「✏️ Week 12–18 複習小考」考試範圍**（2026 Fall 下拉選單）：依 12/24 Class Note「複習背第 12~18 周的單字，下周考」，共 70 字；Study／Cards／Quiz／Spell／🎧 聽寫都可用
