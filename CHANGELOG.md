@@ -5,6 +5,8 @@
 ## 2026-12-27
 
 - **📗 Grammar 文法新增「Unit 9」**：第三人稱單數的特殊變化 has（have）、goes（go）、does（do），出自 Grammar Space Beginner 2 Unit 9 Grammar Station 的 exceptions；含中文、單字與例句發音
+- **Unit 9 加入字尾 y 的規則 10 字**：y 前面是母音直接加 s（plays、stays、pays、enjoys、buys），是子音去 y 加 ies（cries、flies、studies、tries、carries）；中文欄只提示 y 前面是母音或子音，Spell 時要自己判斷
+- Grammar 文法的全選選項改名為「🔥 ALL Grammar」（原本顯示成週次 W3-W9）
 
 ## 2026-12-25
 

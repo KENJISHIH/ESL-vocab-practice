@@ -1204,6 +1204,8 @@
                     const maxW = Math.max(...weeks.map(w => w.week));
                     allOpt.textContent = s.semester === 'science-sup'
                         ? '🔥 ALL Science 補充'
+                        : s.semester === 'grammar'
+                        ? '🔥 ALL Grammar'
                         : `🔥 ALL (W${minW}-W${maxW})`;
                     group.appendChild(allOpt);
                 }
